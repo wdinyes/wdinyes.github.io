@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<article>
+  <h2>{{ page.title | escape }}</h2>
+  <p><small>{{ page.date | date: "%b %-d, %Y" }}</small></p>
+  {{ content }}
+</article>
+<p><a href="{{ '/' | relative_url }}">&laquo; All posts</a></p>

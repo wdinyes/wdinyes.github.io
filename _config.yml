@@ -28,9 +28,8 @@ twitter_username: rhtwilld
 github_username:  wdinyes
 
 # Build settings
-theme: minima
+theme: jekyll-theme-hacker
 plugins:
-  - jekyll-remote-theme
   - jekyll-feed
 
 # Exclude from processing.
