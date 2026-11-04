@@ -6,4 +6,17 @@
 /* Replace the theme's "./ " title prefix with ⌘⌥ */
 header h1:before {
   content: "\2318\2325\00a0";
+  font-size: 34px;
+  line-height: 1; /* don't let the bigger glyphs push the subtitle down */
+}
+
+/* Widen the hanging indent so the title still lines up with the subtitle */
+header h1 {
+  margin-left: -55px;
+}
+
+@media (max-width: 1000px) {
+  header h1 {
+    margin-left: 0;
+  }
 }
